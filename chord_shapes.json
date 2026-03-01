@@ -1,0 +1,224 @@
+{
+  "C": [
+    {
+      "name": "C_open",
+      "strings": ["x", 3, 2, 0, 1, 0],
+      "position": 1,
+      "difficulty": 1,
+      "barre": false
+    }
+  ],
+  "#Cm": [
+    {
+      "name": "#Cm_barre_4",
+      "strings": ["x", 4, 6, 6, 5, 4],
+      "position": 4,
+      "difficulty": 2,
+      "barre": true
+    }
+  ],
+  "C7": [
+    {
+      "name": "C7_open",
+      "strings": ["x", 3, 2, 3, 1, 0],
+      "position": 1,
+      "difficulty": 1,
+      "barre": false
+    }
+  ],
+
+  "D": [
+    {
+      "name": "D_open",
+      "strings": ["x", "x", 0, 2, 3, 2],
+      "position": 1,
+      "difficulty": 1,
+      "barre": false
+    }
+  ],
+  "Dm": [
+    {
+      "name": "Dm_open",
+      "strings": ["x", "x", 0, 2, 3, 1],
+      "position": 1,
+      "difficulty": 1,
+      "barre": false
+    }
+  ],
+  "D7": [
+    {
+      "name": "D7_open",
+      "strings": ["x", "x", 0, 2, 1, 2],
+      "position": 1,
+      "difficulty": 1,
+      "barre": false
+    }
+  ],
+
+  "E": [
+    {
+      "name": "E_open",
+      "strings": [0, 2, 2, 1, 0, 0],
+      "position": 1,
+      "difficulty": 1,
+      "barre": false
+    }
+  ],
+  "Em": [
+    {
+      "name": "Em_open",
+      "strings": [0, 2, 2, 0, 0, 0],
+      "position": 1,
+      "difficulty": 1,
+      "barre": false
+    }
+  ],
+  "E7": [
+    {
+      "name": "E7_open",
+      "strings": [0, 2, 0, 1, 0, 0],
+      "position": 1,
+      "difficulty": 1,
+      "barre": false
+    }
+  ],
+
+  "F": [
+    {
+      "name": "F_barre_1",
+      "strings": [1, 3, 3, 2, 1, 1],
+      "position": 1,
+      "difficulty": 2,
+      "barre": true
+    }
+  ],
+  "#Fm": [
+    {
+      "name": "#Fm_barre_2",
+      "strings": [2, 4, 4, 2, 2, 2],
+      "position": 2,
+      "difficulty": 2,
+      "barre": true
+    }
+  ],
+  "#F": [
+    {
+      "name": "#F_barre_2",
+      "strings": [2, 4, 4, 3, 2, 2],
+      "position": 2,
+      "difficulty": 2,
+      "barre": true
+    }
+  ],
+  "#F7": [
+    {
+      "name": "#F7_barre_2",
+      "strings": [2, 4, 2, 3, 2, 2],
+      "position": 2,
+      "difficulty": 2,
+      "barre": true
+    }
+  ],
+
+  "G": [
+    {
+      "name": "G_open",
+      "strings": [3, 2, 0, 0, 0, 3],
+      "position": 1,
+      "difficulty": 1,
+      "barre": false
+    }
+  ],
+  "Gm": [
+    {
+      "name": "Gm_barre_3",
+      "strings": [3, 5, 5, 3, 3, 3],
+      "position": 3,
+      "difficulty": 2,
+      "barre": true
+    }
+  ],  
+  "#Gm": [
+    {
+      "name": "#Gm_barre_4",
+      "strings": [4, 6, 6, 4, 4, 4],
+      "position": 4,
+      "difficulty": 2,
+      "barre": true
+    }
+  ],
+  "G7": [
+    {
+      "name": "G7_open",
+      "strings": [3, 2, 0, 0, 0, 1],
+      "position": 1,
+      "difficulty": 1,
+      "barre": false
+    }
+  ],
+
+  "A": [
+    {
+      "name": "A_open",
+      "strings": ["x", 0, 2, 2, 2, 0],
+      "position": 1,
+      "difficulty": 1,
+      "barre": false
+    }
+  ],
+  "Am": [
+    {
+      "name": "Am_open",
+      "strings": ["x", 0, 2, 2, 1, 0],
+      "position": 1,
+      "difficulty": 1,
+      "barre": false
+    }
+  ],
+  "A7": [
+    {
+      "name": "A7_open",
+      "strings": ["x", 0, 2, 0, 2, 0],
+      "position": 1,
+      "difficulty": 1,
+      "barre": false
+    }
+  ],
+
+  "B": [
+    {
+      "name": "B_barre_2",
+      "strings": ["x", 2, 4, 4, 4, 2],
+      "position": 2,
+      "difficulty": 2,
+      "barre": true
+    }
+  ],
+  "Bm": [
+    {
+      "name": "Bm_barre_2",
+      "strings": ["x", 2, 4, 4, 3, 2],
+      "position": 2,
+      "difficulty": 2,
+      "barre": true
+    }
+  ],
+  "Bb": [
+    {
+      "name": "Bb_barre_2",
+      "strings": ["x", 1, 3, 3, 3, 1],
+      "position": 1,
+      "difficulty": 2,
+      "barre": true
+    }
+  ],
+  "B7": [
+    {
+      "name": "B7_barre_2",
+      "strings": ["x", 2, 4, 2, 4, 2],
+      "position": 2,
+      "difficulty": 2,
+      "barre": true
+    }
+  ]
+}
